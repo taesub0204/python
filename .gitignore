@@ -40,3 +40,6 @@ cifar-10-batches-py/
 
 # .gz
 *.gz
+
+# ckpt
+*.ckpt
